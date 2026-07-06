@@ -1,0 +1,57 @@
+/* --- CONFIGURAÇÕES GERAIS --- */
+/* O seletor '*' aplica as regras a absolutamente todos os elementos da página */
+* {
+    margin: 0;         /* Remove as margens padrão do navegador */
+    padding: 0;        /* Remove os espaçamentos internos padrão do navegador */
+    box-sizing: border-box; /* Garante que larguras e alturas incluam bordas e preenchimentos */
+    font-family: 'Arial', sans-serif; /* Define uma fonte limpa e legível */
+}
+
+/* Define o comportamento de rolagem suave quando o usuário clica nos links do menu */
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- ESTILIZAÇÃO DO HEADER (CABEÇALHO) --- */
+.cabecalho {
+    background-color: #ffffff; /* Cor de fundo branca */
+    display: flex;             /* Ativa o Flexbox para alinhar itens lado a lado */
+    justify-content: space-between; /* Empurra a logo para a esquerda e o menu para a direita */
+    align-items: center;       /* Alinha verticalmente a logo e o menu no centro */
+    padding: 20px 10%;         /* Espaçamento interno: 20px cima/baixo e 10% nas laterais */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Cria uma sombra leve abaixo do cabeçalho */
+    position: sticky;          /* Faz o cabeçalho ficar fixo no topo ao rolar a página */
+    top: 0;
+    z-index: 100;              /* Garante que o menu fique sempre por cima de outros elementos */
+}
+
+.logo h1 {
+    color: #ff6b6b; /* Cor coral para destacar o nome da marca */
+    font-size: 24px;
+}
+
+/* Remove as bolinhas (estilo de lista) do menu */
+.menu ul {
+    list-style: none;
+    display: flex; /* Coloca os links do menu um ao lado do outro */
+}
+
+/* Espaçamento entre os itens do menu */
+.menu ul li {
+    margin-left: 20px;
+}
+
+/* Estilização dos links do menu */
+.menu ul li a {
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    color: #4a4a4a;        /* Cor cinza escuro */
+    font-weight: bold;     /* Deixa o texto em negrito */
+    transition: color 0.3s; /* Cria um efeito suave na mudança de cor */
+}
+
+/* Muda a cor do link quando o mouse passa por cima (Hover) */
+.menu ul li a:hover {
+    color: #ff6b6b;
+}
+
+/* --- ESTILIZAÇÃO DO BANNER PRINC
